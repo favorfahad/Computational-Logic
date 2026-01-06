@@ -1,0 +1,19 @@
+from random import randint
+
+randomNumber = randint(1, 100)
+guessNumber = 0
+attempts = 7
+
+while attempts > 0:
+    print("Attempts " + str(attempts) + "/7")
+    guessNumber = int(input("Guess the Number: "))
+    if guessNumber > randomNumber:
+        print("Wrong Guess! The number is lesser than your guess.")
+    elif guessNumber < randomNumber:
+        print("Wrong Guess! The number is greater than your guess.")
+    elif guessNumber == randomNumber:
+        print("Well done! The guessed number " + str(guessNumber) + " is right.")
+        break
+    attempts -= 1
+else:
+    print("You lost! Better luck next time.")
